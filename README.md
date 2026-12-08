@@ -7,17 +7,17 @@
 
 Study and practice in types and characteristics of sensors and transducers, measurement and interfacing, troubleshooting, measurement accuracy, noise and interference, A/D and D/A conversion, and project-based applications.
 
----
+
 
 ###### Course Learning Outcomes (CLOs)
 
 Upon completion of this course, students are expected to be able to
 
 | CLO ID | CLO Description |
-| ------ | --------------- |
+|  |  |
 | CLO-1  | อธิบายกลไกเชิงกายภาพของวัสดุ ชนิด คุณสมบัติ หลักการทำงานของเซนเซอร์ ทรานสดิวเซอร์ และการแปลงสัญญาณ (A/D, D/A) เพื่อเลือกใช้งานได้อย่างถูกต้อง |
 | CLO-2  | เชื่อมต่อเซนเซอร์ ทรานสดิวเซอร์ วงจรปรับสภาพสัญญาณ และวงจรขับโหลดเข้ากับระบบควบคุม พร้อมตรวจวัดและบันทึกค่าการทำงานด้วยเครื่องมือวัดทางไฟฟ้าได้อย่างถูกต้อง |
-| CLO-3  | วิเคราะห์สาเหตุของความคลาดเคลื่อน สัญญาณรบกวน ดำเนินการสอบเทียบ (Calibration) และแก้ไขปัญหาการใช้งานเซนเซอร์และทรานสดิวเซอร์ให้ทำงานได้ตามเกณฑ์ที่กำหนด |
+|   | วิเคราะห์สาเหตุของความคลาดเคลื่อน สัญญาณรบกวน ดำเนินการสอบเทียบ (Calibration) และแก้ไขปัญหาการใช้งานเซนเซอร์และทรานสดิวเซอร์ให้ทำงานได้ตามเกณฑ์ที่กำหนด |
 | CLO-4  | ออกแบบและประยุกต์ใช้เซนเซอร์และทรานสดิวเซอร์ร่วมกับระบบควบคุม เพื่อจัดทำโครงงานรายวิชาที่ผ่านการทดสอบความแม่นยำได้อย่างเป็นระบบ |
 
 ###### Note to Instructors
@@ -66,43 +66,7 @@ Upon completion of this course, students are expected to be able to
     - อ่านค่าแรงดันแอนะล็อกจากตัวต้านทานปรับค่าได้ผ่าน 12-bit ADC ของ ESP32-C6 SuperMini เทียบกับค่าที่วัดได้จริงจาก ดิจิทัลมัลติมิเตอร์ การคำนวณเพื่อสอบเทียบ (Calibration) โดยใช้ Excel
     - ทดลองวงจร Op-Amp Buffer/Gain และสังเกตกราฟสัญญาณแบบเรียลไทม์ผ่าน Serial Plotter / Data Logger
 
----
-
-Teaching methods
-
-บรรยาย ถามตอบ ปฏิบัติการทดลอง ค้นคว้า มอบหมายแบบฝึกหัด
-
----
-
-Instruction mode
-
-On-campus (240 mins)
-
----
-
-CLOs
-
-CLO-1
-
-CLO-2
-
----
-
-Instructors
-
-KOSON TRACHU
-
----
-
-Remarks
-
-บรรยาย 120 นาที ปฏิบัติ 120 นาที
-
-[Session 4](https://syllabus.kmitl.ac.th/course-syllabus/03376130#unit4)
-
-Topics
-
-**การแปลงสัญญาณดิจิทัลเป็นแอนะล็อก (D/A Conversion) และวงจรขับทรานสดิวเซอร์ขาออก (Output Driving)**
+**Session 4 การแปลงสัญญาณดิจิทัลเป็นแอนะล็อก (D/A Conversion) และวงจรขับทรานสดิวเซอร์ขาออก (Output Driving)**
 
 - บรรยาย
     - หลักการแปลงสัญญาณดิจิทัลเป็นแอนะล็อก
@@ -114,43 +78,7 @@ Topics
     - การใช้ดิจิทัลมัลติมิเตอร์ วัดค่าแรงดัน DC เฉลี่ยตาม Duty Cycle (0–100%) 
     - การใช้วงจร R-2R Ladder ขนาด 4 บิต เพื่อแปลงสัญญาณ DAC
 
----
-
-Teaching methods
-
-บรรยาย ถามตอบ ปฏิบัติการทดลอง มอบหมายแบบฝึกหัด
-
----
-
-Instruction mode
-
-On-campus (240 mins)
-
----
-
-CLOs
-
-CLO-1
-
-CLO-2
-
----
-
-Instructors
-
-KOSON TRACHU
-
----
-
-Remarks
-
-บรรยาย 120 นาที ปฏิบัติ 120 นาที
-
-[Session 5](https://syllabus.kmitl.ac.th/course-syllabus/03376130#unit5)
-
-Topics
-
-**เซนเซอร์และทรานสดิวเซอร์โดเมนแสงและออปโตอิเล็กทรอนิกส์**
+**Session 5 เซนเซอร์และทรานสดิวเซอร์โดเมนแสงและออปโตอิเล็กทรอนิกส์**
 
 - บรรยาย
     - กลไกโฟตอน–อิเล็กตรอนในสารกึ่งตัวนำ Photoconductive (LDR), Photovoltaic/Photodiode, Phototransistor และ Electroluminescence (LED/IR)
@@ -160,43 +88,7 @@ Topics
     - ใช้ดิจิทัลมัลติมิเตอร์ วัดความต้านทานของ LDR ในสภาพแสงต่าง ๆ เทียบกับการอ่านผ่าน ADC ของ ESP32-C6
     - เปรียบเทียบเวลาตอบสนอง (Response Time) ระหว่าง LDR กับ Photodiode บน Serial Plotter และทดลองใช้ LED รับแสงแบบกลับทาง / วงจร Optocoupler
 
----
-
-Teaching methods
-
-บรรยาย ถามตอบ ปฏิบัติการทดลอง ค้นคว้า
-
----
-
-Instruction mode
-
-On-campus (240 mins)
-
----
-
-CLOs
-
-CLO-1
-
-CLO-2
-
----
-
-Instructors
-
-KOSON TRACHU
-
----
-
-Remarks
-
-บรรยาย 120 นาที ปฏิบัติ 120 นาที
-
-[Session 6](https://syllabus.kmitl.ac.th/course-syllabus/03376130#unit6)
-
-Topics
-
-**เซนเซอร์และทรานสดิวเซอร์โดเมนความร้อนและเทอร์โมอิเล็กทริก (Thermal & Thermoelectric)**
+**Session 6 เซนเซอร์และทรานสดิวเซอร์โดเมนความร้อนและเทอร์โมอิเล็กทริก (Thermal & Thermoelectric)**
 
 - บรรยาย
     - ฟิสิกส์ความร้อนในวัสดุ โลหะต้านทานความร้อน (RTD), สารกึ่งตัวนำเทอร์มิสเตอร์ (NTC/PTC และสมการ Steinhart-Hart / Beta), เซนเซอร์อุณหภูมิวงจรรวม (LM35/DS18B20)
@@ -206,43 +98,8 @@ Topics
     - วัดความต้านทานและแรงดันของ NTC / LM35 ด้วย ดิจิทัลมัลติมิเตอร์ ควบคู่กับการเก็บกราฟการตอบสนองความร้อนบน ESP32-C6 SuperMini
     - ทดลองแผ่น Peltier (TEC) สองทิศทาง  วัดแรงดัน Seebeck จากความต่างอุณหภูมิด้วย DMM ย่าน mV และจ่ายไฟสังเกตด้านร้อน–เย็น
 
----
 
-Teaching methods
-
-บรรยาย ถามตอบ ปฏิบัติการทดลอง ค้นคว้า
-
----
-
-Instruction mode
-
-On-campus (240 mins)
-
----
-
-CLOs
-
-CLO-1
-
-CLO-2
-
----
-
-Instructors
-
-KOSON TRACHU
-
----
-
-Remarks
-
-บรรยาย 120 นาที ปฏิบัติ 120 นาที
-
-[Session 7](https://syllabus.kmitl.ac.th/course-syllabus/03376130#unit7)
-
-Topics
-
-**เซนเซอร์และทรานสดิวเซอร์โดเมนกลศาสตร์และเพียโซอิเล็กทริก**
+**Session 7 เซนเซอร์และทรานสดิวเซอร์โดเมนกลศาสตร์และเพียโซอิเล็กทริก**
 
 - บรรยาย
     - ปรากฏการณ์ Piezoresistive, Strain Gauge, โครงสร้าง Load Cell แบบ Wheatstone Bridge และการใช้ชิป AFE ความละเอียดสูง 24-bit (HX711)
@@ -252,83 +109,10 @@ Topics
     - ทดลอง Piezo Disc สองโหมด — เคาะจับสัญญาณแรงสั่นสะเทือน (พร้อมวงจรป้องกันแรงดันเกิน 3.3V) และป้อนสัญญาณ PWM จาก ESP32-C6 ขับเสียงความถี่ต่าง ๆ
     - เชื่อมต่อ Load Cell + HX711 (หรือ Ultrasonic Sensor) เข้ากับ ESP32-C6 SuperMini อ่านค่าดิบและตรวจเช็กแรงดันเลี้ยงวงจรด้วย DMM
 
----
+**Session 8 สอบกลางภาค** 
 
-Teaching methods
 
-บรรยาย ถามตอบ ปฏิบัติการทดลอง ค้นคว้า
-
----
-
-Instruction mode
-
-On-campus (240 mins)
-
----
-
-CLOs
-
-CLO-1
-
-CLO-2
-
----
-
-Instructors
-
-KOSON TRACHU
-
----
-
-Remarks
-
-บรรยาย 120 นาที ปฏิบัติ 120 นาที
-
-[Session 8](https://syllabus.kmitl.ac.th/course-syllabus/03376130#unit8)
-
-Topics
-
-การประเมินผลกลางภาค (Midterm Evaluation)
-
-สอบกลางภาค (Midterm Assessment) ประเมิน CLO-1 และ CLO-2 พร้อมส่งหัวข้อแนวคิดโครงงานรายวิชา
-
----
-
-Teaching methods
-
-สอบกลางภาค
-
----
-
-Instruction mode
-
-On-campus (180 mins)
-
----
-
-CLOs
-
-CLO-1
-
-CLO-2
-
----
-
-Instructors
-
-KOSON TRACHU
-
----
-
-Remarks
-
-สอบกลางภาค 180 นาที
-
-[Session 9](https://syllabus.kmitl.ac.th/course-syllabus/03376130#unit9)
-
-Topics
-
-**โดเมนแม่เหล็กไฟฟ้า (Electromagnetic)** 
+**Session 9 โดเมนแม่เหล็กไฟฟ้า (Electromagnetic)** 
 
 - บรรยาย
     - ปรากฏการณ์ Hall Effect (สวิตช์แม่เหล็กและเซนเซอร์วัดกระแสไม่สัมผัส เช่น ACS712) และการเหนี่ยวนำแม่เหล็กไฟฟ้าของฟาราเดย์ (Back-EMF)
@@ -337,43 +121,7 @@ Topics
     - ทดสอบ Hall Effect Sensor กับแม่เหล็กถาวร
     - หมุนแกน DC Motor วัดแรงดันเหนี่ยวนำ (Back-EMF) ด้วย ดิจิทัลมัลติมิเตอร์
 
----
-
-Teaching methods
-
-บรรยาย ถามตอบ ปฏิบัติการทดลอง ค้นคว้า
-
----
-
-Instruction mode
-
-On-campus (240 mins)
-
----
-
-CLOs
-
-CLO-1
-
-CLO-2
-
----
-
-Instructors
-
-KOSON TRACHU
-
----
-
-Remarks
-
-บรรยาย 120 นาที ปฏิบัติ 120 นาที
-
-[Session 10](https://syllabus.kmitl.ac.th/course-syllabus/03376130#unit10)
-
-Topics
-
-**โดเมนเคมี/สิ่งแวดล้อม และข้อจำกัดเชิงวัสดุ (Chemical, Environmental & Drift)**
+**Session 10 โดเมนเคมี/สิ่งแวดล้อม และข้อจำกัดเชิงวัสดุ (Chemical, Environmental & Drift)**
 
 - บรรยาย
     - หลักการทำงานของเซนเซอร์ก๊าซโลหะออกไซด์ (MOX / SnO2 เช่นตระกูล MQ) เหตุใดต้องอุ่นฮีตเตอร์ (Preheat), การใช้พลังงาน และอาการค่าลอย (Drift)
@@ -383,45 +131,7 @@ Topics
     - เก็บกราฟ Warm-up Curve และ Drift ของเซนเซอร์ก๊าซ
     - เทียบเสถียรภาพหัววัดความชื้นดินแบบ Resistive กับ Capacitive บน ESP32-C6 SuperMini พร้อมวัดกระแสที่วงจรใช้จริงด้วย ดิจิทัลมัลติมิเตอร์
 
----
-
-Teaching methods
-
-บรรยาย ถามตอบ ปฏิบัติการทดลอง วิเคราะห์ข้อมูล
-
----
-
-Instruction mode
-
-On-campus (240 mins)
-
----
-
-CLOs
-
-CLO-1
-
-CLO-2
-
-CLO-3
-
----
-
-Instructors
-
-KOSON TRACHU
-
----
-
-Remarks
-
-บรรยาย 120 นาที ปฏิบัติ 120 นาที
-
-[Session 11](https://syllabus.kmitl.ac.th/course-syllabus/03376130#unit11)
-
-Topics
-
-**ความแม่นยำในการวัดและการสอบเทียบเซนเซอร์ (Measurement Accuracy & Calibration)**
+**Session 11 ความแม่นยำในการวัดและการสอบเทียบเซนเซอร์ (Measurement Accuracy & Calibration)**
 
 - บรรยาย
     - การจำแนกความคลาดเคลื่อน Systematic Error (Offset / Gain Error) เทียบกับ Random Error (ค่าเฉลี่ย Mean และส่วนเบี่ยงเบนมาตรฐาน SD)
@@ -430,43 +140,8 @@ Topics
 - ปฏิบัติการทดลอง 9
     - ดำเนินการสอบเทียบเซนเซอร์ (เช่น Load Cell / NTC / Ultrasonic หรือ ADC) เทียบกับค่าอ้างอิงมาตรฐานและดิจิทัลมัลติมิเตอร์ นำข้อมูล CSV มาคำนวณสมการ Gain/Offset และอัปโหลดกลับลง ESP32-C6 เพื่อพิสูจน์ว่าความคลาดเคลื่อนลดลงตามเกณฑ์
 
----
 
-Teaching methods
-
-บรรยาย ถามตอบ ปฏิบัติการทดลอง วิเคราะห์ข้อมูล
-
----
-
-Instruction mode
-
-On-campus (240 mins)
-
----
-
-CLOs
-
-CLO-2
-
-CLO-3
-
----
-
-Instructors
-
-KOSON TRACHU
-
----
-
-Remarks
-
-บรรยาย 120 นาที ปฏิบัติ 120 นาที
-
-[Session 12](https://syllabus.kmitl.ac.th/course-syllabus/03376130#unit12)
-
-Topics
-
-**สัญญาณรบกวน การรบกวนทางแม่เหล็กไฟฟ้า และการกรองสัญญาณ (Noise, EMI & Filtering)**
+**Session 12 สัญญาณรบกวน การรบกวนทางแม่เหล็กไฟฟ้า และการกรองสัญญาณ (Noise, EMI & Filtering)**
 
 - บรรยาย
     - แหล่งกำเนิดสัญญาณรบกวนในระบบจริง 50 Hz Power-line Hum, Power Supply Ripple, Floating Pin, สายสัญญาณยาว และ EMI/Back-EMF จากโหลดขาออก (Relay/Motor/PWM) ที่ย้อนมากวนวงจรเซนเซอร์
@@ -475,43 +150,8 @@ Topics
 - ปฏิบัติการทดลอง 10
     - จำลองสถานการณ์รบกวน (เปิด/ปิด Relay หรือมอเตอร์ใกล้สายเซนเซอร์ / ปล่อยขาลอย) สังเกตค่า Noise และส่วนเบี่ยงเบนมาตรฐาน (SD) บน Serial Plotter ของ ESP32-C6 จากนั้นแก้ปัญหาทีละชั้น (Flyback Diode + Bypass Cap + RC Filter + Median/EMA) เปรียบเทียบกราฟก่อน–หลัง
 
----
 
-Teaching methods
-
-บรรยาย ถามตอบ ปฏิบัติการทดลอง วิเคราะห์ข้อมูล
-
----
-
-Instruction mode
-
-On-campus (240 mins)
-
----
-
-CLOs
-
-CLO-2
-
-CLO-3
-
----
-
-Instructors
-
-KOSON TRACHU
-
----
-
-Remarks
-
-บรรยาย 120 นาที ปฏิบัติ 120 นาที
-
-[Session 13](https://syllabus.kmitl.ac.th/course-syllabus/03376130#unit13)
-
-Topics
-
-**การตรวจวิเคราะห์และแก้ปัญหาอย่างเป็นระบบ**
+**Session 13 การตรวจวิเคราะห์และแก้ปัญหาอย่างเป็นระบบ**
 
 - บรรยาย
     - ขั้นตอนการไล่หาจุดเสียแบบเป็นชั้น (Layered Fault-Finding): Physical/Sensor → Power & Wiring → Signal Conditioning (3.3V/5V) → A/D–D/A → Firmware/Protocol
@@ -519,43 +159,9 @@ Topics
 - ปฏิบัติการทดลอง 11
     - (สอบปฏิบัติการ Troubleshooting): แก้โจทย์จำลองปัญหาหน้างาน (Fault Injection) ทั้งฝั่งเซนเซอร์ขาเข้าและทรานสดิวเซอร์ขาออก โดยใช้ DMM และเครื่องมือซอฟต์แวร์ตรวจวิเคราะห์และซ่อมแซมให้ระบบกลับมาทำงานตามสเปก
 
----
 
-Teaching methods
 
-บรรยาย ปฏิบัติการทดลอง สอบปฏิบัติแก้ปัญหา
-
----
-
-Instruction mode
-
-On-campus (240 mins)
-
----
-
-CLOs
-
-CLO-2
-
-CLO-3
-
----
-
-Instructors
-
-KOSON TRACHU
-
----
-
-Remarks
-
-บรรยาย/สรุปแนวทาง 60 นาที สอบปฏิบัติ Troubleshooting 180 นาที
-
-[Session 14](https://syllabus.kmitl.ac.th/course-syllabus/03376130#unit14)
-
-Topics
-
-**การออกแบบสถาปัตยกรรมโครงงานบูรณาการ (Project System Design)**
+**Session 14 การออกแบบสถาปัตยกรรมโครงงานบูรณาการ (Project System Design)**
 
 - บรรยาย / ให้คำปรึกษาทบทวนโครงสร้างระบบครบวงรอบ
     - Input Sensors (ตั้งแต่ 2 โดเมนพลังงานขึ้นไป) → Signal Conditioning & ESP32-C6 SuperMini → Output Transducer / การแสดงผล (สามารถต่อยอดสื่อสารไร้สาย Wi-Fi/BLE เพื่อเชื่อมสู่รายวิชา IoT ได้)
@@ -564,43 +170,8 @@ Topics
     - ประกอบและทดสอบแยกทีละโมดูล (Unit Testing) 
     - ฝั่งเซนเซอร์และฝั่งขับโหลด พร้อมตรวจสอบแรงดัน/กระแสด้วยดิจิทัลมัลติมิเตอร์
 
----
 
-Teaching methods
-
-การเรียนรู้โดยใช้โครงงานเป็นฐาน (Project-Based Learning) ให้คำปรึกษาเป็นรายกลุ่ม
-
----
-
-Instruction mode
-
-On-campus (240 mins)
-
----
-
-CLOs
-
-CLO-3
-
-CLO-4
-
----
-
-Instructors
-
-KOSON TRACHU
-
----
-
-Remarks
-
-ให้คำปรึกษา 60 นาที ปฏิบัติการโครงงาน 180 นาที
-
-[Session 15](https://syllabus.kmitl.ac.th/course-syllabus/03376130#unit15)
-
-Topics
-
-การบูรณาการระบบโครงงาน การสอบเทียบ และการจัดการสัญญาณรบกวน
+**Session 15 การบูรณาการระบบโครงงาน การสอบเทียบ และการจัดการสัญญาณรบกวน**
 
 - บรรยาย
     - ให้คำปรึกษาตรวจความก้าวหน้าการรวมระบบ (Hardware + Firmware Integration)
@@ -608,43 +179,10 @@ Topics
 - ปฏิบัติการทดลอง
     - รวมวงจรและเฟิร์มแวร์ทั้งหมดเข้าด้วยกัน ดำเนินการสอบเทียบ (Calibration) และติดตั้งวงจร/อัลกอริทึมกรองสัญญาณ พร้อมเก็บหลักฐานกราฟเปรียบเทียบก่อน–หลัง
 
----
 
-Teaching methods
 
-การเรียนรู้โดยใช้โครงงานเป็นฐาน (Project-Based Learning) ให้คำปรึกษาเป็นรายกลุ่ม
 
----
-
-Instruction mode
-
-On-campus (240 mins)
-
----
-
-CLOs
-
-CLO-3
-
-CLO-4
-
----
-
-Instructors
-
-KOSON TRACHU
-
----
-
-Remarks
-
-ให้คำปรึกษาและตรวจรายงาน 120 นาที ปฏิบัติการทดสอบ 120 นาที
-
-[Session 16](https://syllabus.kmitl.ac.th/course-syllabus/03376130#unit16)
-
-Topics
-
-**การนำเสนอโครงงานและประเมินผลปลายภาค (Project Demonstration & Final Evaluation)**
+**Session 16 การนำเสนอโครงงานและประเมินผลปลายภาค (Project Demonstration & Final Evaluation)**
 
 - กิจกรรมประเมินผลสอบข้อเขียนปลายภาค
     - ประเมินความเข้าใจกลไกเชิงกายภาพ การเลือกใช้เซนเซอร์ การคำนวณ A/D–D/A การสอบเทียบ และการวิเคราะห์ปัญหาสัญญาณรบกวน
@@ -652,55 +190,18 @@ Topics
     - ส่งมอบรายงานโครงงาน ซอร์สโค้ด
 - ส่งคืนอุปกรณ์ยืม (บอร์ด ESP32-C6 SuperMini และดิจิทัลมัลติมิเตอร์)
 
----
-
-Teaching methods
-
-นำเสนอผลงาน สาธิตการทำงานจริง สอบปลายภาค
-
----
-
-Instruction mode
-
-On-campus (240 mins)
-
----
-
-CLOs
-
-CLO-1
-
-CLO-2
-
-CLO-3
-
-CLO-4
-
----
-
-Instructors
-
-KOSON TRACHU
-
----
-
-Remarks
-
-สอบข้อเขียน 120 นาที สาธิตและนำเสนอโครงงาน 120 นาที
-
----
 
 ###### Assessment Plan
 
 | Assessment Activity                                                            | Weeks       | CLOs                                         | Percent (%) |
-| ------------------------------------------------------------------------------ | ----------- | -------------------------------------------- | ----------- |
+|  | -- | -- | -- |
 | การมีส่วนร่วมในชั้นเรียน & แบบทดสอบย่อย (Concept Check-in)                     | 1–15        | CLO-1                                        | 10 %        |
-| ปฏิบัติการทดลองและบันทึกข้อมูลการวัดรายสัปดาห์ (Lab & Data Log)                | 1–7, 9–12   | CLO-1<br><br>CLO-2<br><br>CLO-3              | 30 %        |
-| สอบปฏิบัติการตรวจวิเคราะห์และแก้ปัญหา (Troubleshooting Lab Exam)               | 13          | CLO-2<br><br>CLO-3                           | 15 %        |
-| สอบข้อเขียนกลางภาคและปลายภาค (Midterm & Final Exam)                            | 8, 16       | CLO-1<br><br>CLO-3                           | 20 %        |
-| โครงงานบูรณาการรายวิชา (Final Project: Proposal, Prototype, Validation & Demo) | 8, 14–16    | CLO-1<br><br>CLO-2<br><br>CLO-3<br><br>CLO-4 | 25 %        |
+| ปฏิบัติการทดลองและบันทึกข้อมูลการวัดรายสัปดาห์ (Lab & Data Log)                | 1–7, 9–12   | CLO-1<br><br>CLO-2<br><br>              | 30 %        |
+| สอบปฏิบัติการตรวจวิเคราะห์และแก้ปัญหา (Troubleshooting Lab Exam)               | 13          | CLO-2<br><br>                           | 15 %        |
+| สอบข้อเขียนกลางภาคและปลายภาค (Midterm & Final Exam)                            | 8, 16       | CLO-1<br><br>                           | 20 %        |
+| โครงงานบูรณาการรายวิชา (Final Project: Proposal, Prototype, Validation & Demo) | 8, 14–16    | CLO-1<br><br>CLO-2<br><br><br><br>CLO-4 | 25 %        |
 
----
+
 
 ###### Course Policies
 
@@ -710,7 +211,7 @@ Class policy
 - งานปฏิบัติการทดลองในแต่ละสัปดาห์ควรทำให้เสร็จและบันทึกผลการวัดภายในคาบเรียน หากไม่สามารถเข้าเรียนได้ให้แจ้งผู้สอนล่วงหน้า
 - ผู้เรียนต้องดูแลรักษาอุปกรณ์ที่ยืมใช้งาน (**ดิจิทัลมัลติมิเตอร์** และ **บอร์ด ESP32-C6 SuperMini**) ด้วยความระมัดระวัง ปฏิบัติตามข้อควรระวังเรื่องแรงดัน 3.3V และส่งคืนครบถ้วนในสัปดาห์ที่ 16
 
----
+
 
 Grading policy
 
